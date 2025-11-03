@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortify Inv - Secure Investment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Fortify Inv</h1>
+<p>Invest Smartly and Earn Daily Returns</p>
+<a href="login.html" class="btn">Login</a>
+<a href="register.html" class="btn">Register</a>
+</header>
+</body>
+</html>body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f5f5f5;
+  color: #222;
+}
+header {
+  margin-top: 100px;
+}
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+input, button {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Login</h2>
+<form action="dashboard.html">
+<input type="text" placeholder="Username" required><br>
+<input type="password" placeholder="Password" required><br>
+<button type="submit">Login</button>
+</form>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Create Account</h2>
+<form action="dashboard.html">
+<input type="text" placeholder="Username" required><br>
+<input type="email" placeholder="Email" required><br>
+<input type="password" placeholder="Password" required><br>
+<button type="submit">Register</button>
+</form>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Welcome to Your Dashboard</h2>
+<p>Balance: ₦10,000</p>
+<p>Daily Interest: ₦1,000 (10%)</p>
+<a href="deposit.html" class="btn">Deposit</a>
+<a href="withdraw.html" class="btn">Withdraw</a>
+<a href="admin.html" class="btn">Admin Login</a>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deposit - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Deposit Funds</h2>
+<p>Demo Paystack Button Below</p>
+<button onclick="alert('Demo Paystack: No real money')">Deposit with Paystack</button>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Withdraw - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Request Withdrawal</h2>
+<form>
+<input type="number" placeholder="Amount" required><br>
+<input type="text" placeholder="Account Number" required><br>
+<button type="submit">Request Withdrawal</button>
+</form>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login - Fortify Inv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Admin Login</h2>
+<form onsubmit="return checkPassword()">
+<input type="password" placeholder="Password" id="adminPass" required><br>
+<button type="submit">Login</button>
+</form>
+<script>
+function checkPassword() {
+  const pass = document.getElementById('adminPass').value;
+  if(pass === 'Fotify@123'){
+    alert('Admin login successful');
+    return true;
+  } else {
+    alert('Wrong password!');
+    return false;
+  }
+}
+</script>
+</body>
+</html>
